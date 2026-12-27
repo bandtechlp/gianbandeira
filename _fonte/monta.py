@@ -11,7 +11,7 @@ def topo(cur):
   m=''.join(f'<a href="{h}"{" aria-current=\"page\"" if h==cur else ""}>{t}</a>' for h,t in MENU)
   return f'''<div class="aviso"><div class="f"><span>Você aprova a arte antes de pagar</span><span class="so">Envio para todo o Brasil</span></div></div>
 <header>
-<div class="f l1"><a class="marca" href="./">Bandeira</a>
+<div class="f l1"><a class="marca" href="./" aria-label="BandTech, início">Band<span>Tech</span></a>
 <form class="busca" action="loja.html" role="search"><input name="q" type="search" aria-label="O que você procura?" placeholder="O que você procura?" maxlength="60" required><button aria-label="Buscar">{ic('busca')}</button></form>
 <div class="acoes"><a href="{ZAP}" target="_blank" rel="noopener">{ic('zap')}<span class="t">WhatsApp</span></a><a href="pedido.html">{ic('carrinho')}<span class="t">Carrinho</span><span data-conta hidden></span></a></div></div>
 <nav class="menu" aria-label="Categorias"><div class="f">{m}</div></nav>

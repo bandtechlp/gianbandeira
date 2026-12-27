@@ -38,7 +38,7 @@ if(g){
     document.querySelectorAll(".busca input").forEach(function(i){i.value=b})}
   $("#tit").textContent=b?"Busca: "+b:cat?cat.nome:"Todos os produtos";
   $("#sub").textContent=b?"":cat?cat.texto:"Escolha um modelo. A arte é feita para você.";
-  document.title=$("#tit").textContent+" | Bandeira";
+  document.title=$("#tit").textContent+" | BandTech";
   document.querySelectorAll(".filtro a").forEach(function(a){if(!b&&(a.dataset.c||"")===(cat?c:""))a.setAttribute("aria-current","page")});
   ps.forEach(function(p){g.append(card(p))});
   if(ss.length){$("#servs").hidden=false;ss.forEach(function(s){var li=el("li"),a=el("a","",s.nome);a.href=s.link;li.append(a);$("#servs ul").append(li)})}
@@ -52,7 +52,7 @@ if(d){
   if(!p){location.replace("loja.html")}
   else{
     var ct=C.categorias[p.cat],f=$("#compra");
-    document.title=p.nome+" | Bandeira";
+    document.title=p.nome+" | BandTech";
     var im=$("#p-foto");im.src=p.foto;im.alt=p.alt;
     $("#p-cat").textContent=ct.nome;$("#p-cat").href="loja.html?c="+p.cat;
     $("#p-nome").textContent=p.nome;$("#p-preco").textContent=preco(p);$("#p-texto").textContent=ct.texto;

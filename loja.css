@@ -191,3 +191,7 @@ html{scroll-padding-top:140px}
 .vant{margin-bottom:clamp(44px,6vw,80px);border-top:1px solid var(--risco)}
 @media (max-width:640px){.slide .f{height:600px}}
 @media (prefers-reduced-motion:reduce){.bt.bt.bt,.nossa{transition:none}}
+.marca span{color:var(--latao)}
+.def1 p{margin-bottom:0}.def1 .faz{margin-top:14px;padding-top:14px;border-top:2px solid var(--latao);font-weight:600;color:#ecd08a;max-width:34ch}
+.def1 h2{font-size:clamp(3.2rem,6.6vw,5.8rem)}
+@media (max-width:640px){.slide .f{height:660px}.def1 .faz{margin-top:12px;padding-top:12px}}
