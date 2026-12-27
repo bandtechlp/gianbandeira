@@ -95,6 +95,10 @@ if(s){
     if(!window.open(u,"_blank"))location.href=u});
 }
 
+/* Cor do botão no toque: fica um instante para dar para ver no celular */
+document.addEventListener("pointerdown",function(e){var b=e.target.closest&&e.target.closest(".bt,.nossa,.filtro a");if(!b)return;
+  b.classList.add("toque");setTimeout(function(){b.classList.remove("toque")},450)});
+
 /* Banner */
 var bn=$(".banner");
 if(bn){var tr=$(".trilho",bn),n=tr.children.length,pts=bn.querySelectorAll(".pontos button");

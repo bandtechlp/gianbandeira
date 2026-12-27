@@ -158,3 +158,31 @@ html{scroll-padding-top:140px}
 @media (max-width:800px){.desp .f{grid-template-columns:minmax(0,1fr)}}
 .desp img{width:min(100%,420px);margin-inline:auto;aspect-ratio:1;border-radius:50%;border:8px solid var(--latao);box-shadow:0 0 0 8px var(--preto),0 0 0 11px var(--musgo)}
 @media (max-width:800px){.desp img{width:min(84%,340px)}.desp h2,.desp p,.desp .num{text-align:center}}
+
+/* Botões de vidro: gradiente transparente em repouso, cor cheia no toque */
+.bt{--v1:rgba(243,237,217,.24);--v2:rgba(243,237,217,.05);--vb:rgba(243,237,217,.5);--vt:var(--claro);--c1:#e6c77c;--c2:#c08f2f;--ct:var(--tinta)}
+.bt.p,.slide .bt,.quem .bt{--v1:rgba(214,173,82,.62);--v2:rgba(201,162,75,.16);--vb:#e0bd6c}
+.claro .bt,.lado.a .bt{--v1:rgba(27,30,19,.16);--v2:rgba(27,30,19,.03);--vb:rgba(27,30,19,.55);--vt:var(--tinta);--c1:#5c6733;--c2:#2f3519;--ct:var(--claro)}
+.claro .bt.p,.claro button.bt{--v1:rgba(201,162,75,.72);--v2:rgba(201,162,75,.2);--vb:#a47d2b}
+.bt.bt.bt,.claro .bt.bt:not(#x){position:relative;overflow:hidden;clip-path:none;border:1.5px solid var(--vb);border-radius:14px;color:var(--vt);background:linear-gradient(120deg,var(--v1),var(--v2) 75%);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 6px 18px rgba(0,0,0,.16);transition:transform .15s,box-shadow .2s,color .15s;isolation:isolate}
+.bt::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(120deg,var(--c1),var(--c2));opacity:0;transition:opacity .2s}
+.bt.toque::before,.bt:active::before{opacity:1;transition-duration:.05s}
+.bt.bt.bt.toque,.bt.bt.bt:active,.claro .bt.bt.toque:not(#x),.claro .bt.bt:active:not(#x){color:var(--ct);transform:scale(.97)}
+@media (hover:hover){.bt:hover::before{opacity:1}.bt.bt.bt:hover,.claro .bt.bt:hover:not(#x){color:var(--ct);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 10px 26px rgba(0,0,0,.28)}}
+.filtro a{border-radius:14px;border:1.5px solid rgba(27,30,19,.45);background:linear-gradient(120deg,rgba(27,30,19,.12),rgba(27,30,19,.02));transition:background .15s,color .15s}
+.filtro a.toque,.filtro a[aria-current]{background:linear-gradient(120deg,#5c6733,#2f3519);color:var(--claro)}
+.busca{border-radius:14px;overflow:hidden}
+
+/* Cartão da loja, ao lado da foto */
+.nossa{display:flex;align-items:center;text-decoration:none;color:var(--claro);border:1.5px solid rgba(224,189,108,.7);border-radius:20px;background:linear-gradient(150deg,rgba(214,173,82,.4),rgba(18,20,13,.72) 55%);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 18px 40px rgba(0,0,0,.4);transition:transform .2s,background .2s,color .2s}
+.nossa img{height:auto;flex:none}
+.nossa b{display:block;font:800 1.9rem/1 Estencil,Impact,sans-serif;text-transform:uppercase}
+.nossa small{display:block;font-size:1.02rem;line-height:1.35;margin-top:8px}
+.nossa em{display:block;font-style:normal;font-weight:600;color:#e9cb85;margin-top:4px}
+.nossa.toque,.nossa:active{transform:scale(.98);color:var(--tinta);background:linear-gradient(150deg,#ecd08a,#c08f2f)}.nossa.toque em,.nossa:active em{color:var(--tinta)}
+@media (hover:hover){.nossa:hover{transform:translateY(-4px);color:var(--tinta);background:linear-gradient(150deg,#ecd08a,#c08f2f)}.nossa:hover em{color:var(--tinta)}.nossa:hover img{filter:brightness(.25)}}
+.nossa.toque img{filter:brightness(.25)}
+@media (min-width:1001px){.def1 .f{grid-template-columns:minmax(0,1fr) auto 270px;gap:24px}.nossa{flex-direction:column;text-align:center;padding:24px 20px;gap:14px}.nossa img{width:180px}}
+@media (min-width:641px) and (max-width:1000px){.def1 .f{position:relative}.nossa{position:absolute;right:0;bottom:50px;padding:12px 16px;gap:14px}.nossa img{width:84px}.nossa b{font-size:1.5rem}}
+@media (max-width:640px){.slide .f{height:690px}.def1 .f{position:relative}.nossa{position:absolute;left:0;right:0;bottom:42px;padding:12px 14px;gap:12px}.nossa img{width:78px}.nossa span{flex:1}.nossa b{font-size:1.5rem}.nossa small{display:none}}
+@media (prefers-reduced-motion:reduce){.bt.bt.bt,.nossa{transition:none}}
