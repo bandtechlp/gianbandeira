@@ -17,7 +17,7 @@ window.addEventListener("pageshow",function(){ler();conta()});
 
 function card(p){
   var a=el("article","card"),l=el("a","foto");l.href="produto.html?id="+p.id;
-  var i=el("img");i.src=p.foto;i.alt=p.alt;i.width=600;i.height=840;i.loading="lazy";l.append(i);
+  var i=el("img");i.src=p.foto;i.alt=p.alt;i.width=800;i.height=1000;i.loading="lazy";l.append(i);
   if(p.selo)l.append(el("b","selo",p.selo));
   var h=el("h3"),t=el("a","",p.nome);t.href=l.href;h.append(t);
   var b=el("a","bt p","Personalizar");b.href=l.href;b.setAttribute("aria-label","Personalizar "+p.nome);
@@ -54,6 +54,7 @@ if(d){
     var ct=C.categorias[p.cat],f=$("#compra");
     document.title=p.nome+" | Bandeira";
     var im=$("#p-foto");im.src=p.foto;im.alt=p.alt;
+    var re=$("#p-real");re.src=p.real;re.alt="Foto real: "+p.nome;
     $("#p-cat").textContent=ct.nome;$("#p-cat").href="loja.html?c="+p.cat;
     $("#p-nome").textContent=p.nome;$("#p-preco").textContent=preco(p);$("#p-texto").textContent=ct.texto;
     $("#p-video").href="https://www.tiktok.com/@gianbandeira/video/"+p.video;
@@ -75,7 +76,7 @@ if(s){
   if(antigo&&!ler().length)location.replace("loja.html?c="+antigo);
   var pinta=function(){
     var v=ler();s.textContent="";$("#vazio").hidden=!!v.length;$("#ideia").required=!v.length;
-    v.forEach(function(i,n){var p=acha(i.id),li=el("li"),im=el("img");im.src=p.foto;im.alt="";im.width=600;im.height=840;
+    v.forEach(function(i,n){var p=acha(i.id),li=el("li"),im=el("img");im.src=p.foto;im.alt="";im.width=800;im.height=1000;
       var t=el("div"),q=el("input"),r=el("button","tira","Tirar");
       t.append(el("b","",p.nome),el("span","",C.categorias[p.cat].campo+": "+i.nome),el("span","",preco(p)));
       q.type="number";q.min=1;q.max=999;q.inputMode="numeric";q.value=i.qtd;q.setAttribute("aria-label","Quantidade de "+p.nome);

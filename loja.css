@@ -191,3 +191,18 @@ html{scroll-padding-top:140px}
 .vant{margin-bottom:clamp(44px,6vw,80px);border-top:1px solid var(--risco)}
 @media (max-width:640px){.slide .f{height:600px}}
 @media (prefers-reduced-motion:reduce){.bt.bt.bt,.nossa{transition:none}}
+
+/* Peças recortadas */
+.card .foto,.fotos>.peca,.cats img.peca,.vid img.peca,#sacola img{background:radial-gradient(circle at 50% 42%,#f7f3e4,#cfc6a4)}
+.card .foto{border-radius:14px}.card .foto img{object-fit:contain}
+.cats img.peca{object-fit:contain;padding:6px}
+.vid img.peca{aspect-ratio:4/5}
+#sacola img{object-fit:contain}
+.fotos{display:grid;gap:14px}.fotos>.peca{display:block;width:100%;height:auto;border-radius:16px}
+.fotos figure{display:flex;align-items:center;gap:14px}.fotos figure img{width:92px;height:120px;object-fit:cover;border-radius:10px}.fotos figcaption{color:var(--cinza)}
+.par2 a{display:block;width:min(48%,270px);transition:transform .2s}.par2 a+a{margin-top:50px}
+.par2 img.peca{width:100%;max-width:none;border:0;margin:0;filter:drop-shadow(0 0 1px rgba(243,237,217,.9)) drop-shadow(0 14px 18px rgba(0,0,0,.55))}
+.par2 a:active{transform:scale(.96)}
+@media (hover:hover){.par2 a:hover{transform:translateY(-6px) scale(1.03)}}
+@media (max-width:640px){.par2{gap:8px}.par2 a{width:49%}.par2 a+a{margin-top:26px}.par2 img+img{margin-top:0}}
+.vant{margin-bottom:0}
