@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Giancarlos Bandeira | Defensio e BandTech</title>
-<meta name="description" content="Vendedor credenciado Defensio em Lago da Pedra, MA: assessoria para CR e documentação. Na BandTech, troféus personalizados, placas, medalhas, serviços gráficos, TI, documentos e serviços digitais.">
+<meta name="description" content="Vendedor credenciado Defensio em Lago da Pedra, MA: assessoria para CR e documentação. Na BandTech, troféus personalizados, plaquinhas de identificação de aves, placas, medalhas, serviços gráficos, TI, documentos e serviços digitais.">
 <meta name="theme-color" content="#12140d">
 <script data-goatcounter="https://bandtechlp.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <style>
@@ -57,6 +57,20 @@ nav a:hover{border-color:var(--latao)}
 .trof p{font-size:1.24rem;max-width:34ch;margin:26px 0 30px}
 .trof h3{color:var(--areia)}.trof ul+h3{margin-top:34px}.trof ul{list-style:none;margin-top:14px;border-top:4px dashed var(--musgo)}
 .trof li{font:800 clamp(2.1rem,4.4vw,3.5rem)/1 Estencil,Impact,sans-serif;text-transform:uppercase;padding:20px 0 16px;border-bottom:1px solid rgba(217,204,161,.26);color:var(--claro)}
+
+.vids{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,22px)}
+.trof .vids{grid-column:1/-1}
+.vid{position:relative;display:block;overflow:hidden;text-decoration:none;color:var(--claro);background:#090a06;clip-path:polygon(16px 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%,0 16px)}
+.vid img{display:block;width:100%;height:auto;transition:transform .35s}
+.vid:hover img{transform:scale(1.04)}
+.vid b{display:block;position:relative;padding:14px 14px 0;background:#090a06;font:800 clamp(1.3rem,2vw,1.75rem)/1 Estencil,Impact,sans-serif;text-transform:uppercase}
+.vid span{display:block;position:relative;padding:6px 14px 16px;background:#090a06;color:var(--latao);font-weight:600}
+.plaq{background:var(--mata);padding:clamp(56px,8vw,108px) 0}
+.plaq h2{font-size:clamp(3.3rem,9vw,7.4rem);line-height:.9;color:var(--areia)}
+.plaq h2 span{display:block;width:max-content;max-width:100%;font-size:.4em;line-height:1;margin-top:16px;padding:.26em .5em .2em;background:var(--areia);color:var(--tinta)}
+.plaq .g{font-size:1.24rem;max-width:44ch;margin:24px 0 40px}
+.plaq .passos{background:none;padding:clamp(44px,5vw,64px) 0 0}
+.plaq .bts{margin-top:44px}.plaq .bt:not(.p){background:var(--oliva)}.plaq .bt:not(.p):hover{background:var(--musgo)}
 
 .serv{display:grid;grid-template-columns:1fr 1fr}
 .lado{position:relative;overflow:hidden;padding:clamp(56px,7vw,100px) clamp(20px,5vw,72px);display:flex;flex-direction:column}
@@ -132,18 +146,19 @@ footer{padding:26px 0;color:var(--apoio)}
  .serv,.def .f,.sob .f,.trof .f,.docs .tres{grid-template-columns:1fr}
  .lado.a,.lado.b{padding-inline:20px}
  .folha{margin:0 10px;top:-14px}
+ .vids{grid-template-columns:repeat(2,minmax(0,1fr))}
  .passos ol{grid-template-columns:1fr;margin-top:34px}
  .passos li{border-top:0;border-left:4px dashed var(--musgo);padding:0 0 30px 30px}
  .passos li::before{top:0;left:-14px}
  .passos li:last-child{padding-bottom:0}
 }
-@media (max-width:560px){nav a.x{display:none}.marca{font-size:1.65rem}.bts .bt,.lado .bt{width:100%}.docs h2{font-size:min(2.9rem,12.4vw)}.f{width:calc(100% - 40px)}}
+@media (max-width:560px){nav a.x{display:none}.marca{font-size:1.65rem}.bts .bt,.lado .bt{width:100%}.docs h2{font-size:min(2.9rem,12.4vw)}.plaq h2{font-size:min(4.4rem,16vw)}.plaq h2 span{font-size:.36em}.f{width:calc(100% - 40px)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bt{transition:none}}
 </style>
 </head>
 <body>
 <header><div class="f"><a class="marca" href="#inicio">BandTech</a>
-<nav aria-label="Principal"><a href="#defensio">Defensio</a><a href="#trofeus">Troféus</a><a class="x" href="#servicos">Serviços</a><a class="x" href="#sobre">Sobre</a><a href="#contato">Contato</a></nav></div></header>
+<nav aria-label="Principal"><a href="#defensio">Defensio</a><a href="#trofeus">Troféus</a><a class="x" href="#plaquinhas">Plaquinhas</a><a class="x" href="#servicos">Serviços</a><a class="x" href="#sobre">Sobre</a><a href="#contato">Contato</a></nav></div></header>
 <main>
 <div class="abre" id="inicio"><div class="f">
   <div class="topo">
@@ -194,6 +209,20 @@ footer{padding:26px 0;color:var(--apoio)}
     <div class="bts"><a class="bt p" href="https://wa.me/5599991351548?text=Ol%C3%A1%2C%20Giancarlos!%20Quero%20um%20or%C3%A7amento%20de%20trof%C3%A9us." target="_blank" rel="noopener">Orçar troféus</a></div>
   </div>
   <div><h3>Também faço para</h3><ul><li>Corridas</li></ul><h3>E ainda</h3><ul><li>Placas</li><li>Medalhas</li></ul></div>
+  <div class="vids"><a class="vid" href="https://www.tiktok.com/@gianbandeira/video/7712584675297955092" data-goatcounter-click="video-trofeu-coleirista" data-goatcounter-title="Vídeo: Coleirista do Lago" target="_blank" rel="noopener"><img src="trofeu-coleirista.jpg" width="600" height="840" loading="lazy" alt="Troféu preto e dourado Coleirista do Lago, com base preta e placa de campeão"><b>Coleirista do Lago</b><span>Ver o vídeo</span></a><a class="vid" href="https://www.tiktok.com/@gianbandeira/video/7712584254747692309" data-goatcounter-click="video-trofeu-trinca-ferro" data-goatcounter-title="Vídeo: Trinca-Ferro" target="_blank" rel="noopener"><img src="trofeu-trinca-ferro.jpg" width="600" height="840" loading="lazy" alt="Troféu azul e dourado do Torneio de Trinca-Ferro, com base preta"><b>Trinca-Ferro</b><span>Ver o vídeo</span></a><a class="vid" href="https://www.tiktok.com/@gianbandeira/video/7695061785501568276" data-goatcounter-click="video-trofeu-corrida" data-goatcounter-title="Vídeo: Corrida" target="_blank" rel="noopener"><img src="trofeu-corrida.jpg" width="600" height="840" loading="lazy" alt="Troféu de corrida com a silhueta de um corredor"><b>Corrida</b><span>Ver o vídeo</span></a><a class="vid" href="https://www.tiktok.com/@gianbandeira/video/7663594655375822101" data-goatcounter-click="video-maquina-corte" data-goatcounter-title="Vídeo: Produção" target="_blank" rel="noopener"><img src="maquina-corte.jpg" width="600" height="840" loading="lazy" alt="Máquina a laser cortando troféus em acrílico"><b>Produção</b><span>Ver o vídeo</span></a></div>
+</div></section>
+
+<section class="plaq" id="plaquinhas"><div class="f">
+  <h2>Plaquinhas <span>de identificação de aves</span></h2>
+  <p class="g">O nome da sua ave em uma plaquinha com arte exclusiva. Feita em acrílico, adesivo e resina.</p>
+  <div class="vids"><a class="vid" href="https://www.tiktok.com/@gianbandeira/video/7670883919725743380" data-goatcounter-click="video-plaquinha-revoada" data-goatcounter-title="Vídeo: Revoada" target="_blank" rel="noopener"><img src="plaquinha-revoada.jpg" width="600" height="840" loading="lazy" alt="Plaquinha Revoada, com contorno azul e um pássaro no topo"><b>Revoada</b><span>Ver o vídeo</span></a><a class="vid" href="https://www.tiktok.com/@gianbandeira/video/7577906808174480648" data-goatcounter-click="video-plaquinha-raio" data-goatcounter-title="Vídeo: Raio" target="_blank" rel="noopener"><img src="plaquinha-raio.jpg" width="600" height="840" loading="lazy" alt="Plaquinha Raio, com letras brancas em relevo"><b>Raio</b><span>Ver o vídeo</span></a><a class="vid" href="https://www.tiktok.com/@gianbandeira/video/7670884252510211349" data-goatcounter-click="video-plaquinha-cascavel" data-goatcounter-title="Vídeo: Cascavel" target="_blank" rel="noopener"><img src="plaquinha-cascavel.jpg" width="600" height="840" loading="lazy" alt="Plaquinha Cascavel, com uma serpente no topo"><b>Cascavel</b><span>Ver o vídeo</span></a><a class="vid" href="https://www.tiktok.com/@gianbandeira/video/7671945325870845205" data-goatcounter-click="video-plaquinha-sao-raphael" data-goatcounter-title="Vídeo: São Raphael" target="_blank" rel="noopener"><img src="plaquinha-sao-raphael.jpg" width="600" height="840" loading="lazy" alt="Plaquinha São Raphael, com um anjo de asas abertas"><b>São Raphael</b><span>Ver o vídeo</span></a></div>
+  <div class="passos"><ol>
+    <li><h3>Você manda</h3><p>O nome da ave e uma imagem de referência, pelo WhatsApp.</p></li>
+    <li><h3>Eu crio a arte</h3><p>Feita para o nome da sua ave.</p></li>
+    <li><h3>Você aprova</h3><p>Veja como vai ficar antes de pagar.</p></li>
+    <li><h3>Vai para a produção</h3><p>Assim que o pagamento é feito.</p></li>
+  </ol></div>
+  <div class="bts"><a class="bt p" href="https://wa.me/5599991351548?text=Ol%C3%A1%2C%20Giancarlos!%20Quero%20uma%20plaquinha%20para%20a%20minha%20ave.%20O%20nome%20dela%20%C3%A9%3A%20" target="_blank" rel="noopener">Quero minha plaquinha</a><a class="bt" href="https://www.tiktok.com/@gianbandeira" target="_blank" rel="noopener">Ver mais no TikTok</a></div>
 </div></section>
 
 <section class="serv" id="servicos">
