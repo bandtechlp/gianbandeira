@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Giancarlos Bandeira | Defensio e BandTech</title>
-<meta name="description" content="Vendedor credenciado Defensio em Lago da Pedra, MA: assessoria para CR e documentação. Na BandTech, troféus personalizados para torneios de aves, placas, medalhas, serviços gráficos e TI.">
+<meta name="description" content="Vendedor credenciado Defensio em Lago da Pedra, MA: assessoria para CR e documentação. Na BandTech, troféus personalizados, placas, medalhas, serviços gráficos, TI, documentos e serviços digitais.">
 <meta name="theme-color" content="#12140d">
 <script data-goatcounter="https://bandtechlp.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <style>
@@ -30,14 +30,16 @@ nav{display:flex;gap:clamp(14px,2.4vw,32px)}
 nav a{text-decoration:none;font-weight:600;padding:10px 0;border-bottom:3px solid transparent}
 nav a:hover{border-color:var(--latao)}
 
-.abre{background:var(--oliva) url(fundo.jpg) 60% 100%/cover;overflow:hidden}
-.abre .f{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);min-height:min(740px,calc(100vh - 62px))}
-.abre h1{font-size:clamp(4.4rem,12.4vw,10.6rem);line-height:.9;color:var(--claro)}
-.abre h1 span{display:block}
-.fala{align-self:center;padding:48px 0 64px;position:relative;z-index:2;white-space:normal}
-.fala h1{width:max-content}
-.fala p{font-size:1.28rem;line-height:1.45;max-width:31ch;margin:26px 0 30px}
-.eu{align-self:end;justify-self:end;display:block;width:auto;height:min(700px,calc(100vh - 90px));max-width:none;margin-right:-30px;filter:drop-shadow(-18px 10px 26px rgba(10,12,6,.55))}
+.abre{background:radial-gradient(ellipse 60% 85% at 50% 62%,rgba(14,16,9,.08),rgba(14,16,9,.74) 100%),var(--oliva) url(tecido.jpg) center/cover;overflow:hidden}
+.abre .f{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);column-gap:30px;padding-top:34px}
+.topo{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:clamp(18px,2.6vw,40px)}
+.topo img{display:block;width:min(100%,215px);height:auto;filter:drop-shadow(0 4px 8px rgba(10,12,6,.5))}
+.topo img:last-child{justify-self:end}
+.abre h1{font-size:clamp(3.4rem,6.5vw,5.3rem);line-height:.95;color:var(--claro);text-align:center;white-space:nowrap}
+.sai{display:contents}
+.sai p{grid-area:2/1;align-self:center;font-size:1.28rem;line-height:1.45;max-width:28ch;background:rgba(18,20,13,.82);padding:22px 24px}
+.sai .bts{grid-area:2/3;align-self:center;justify-self:end;flex-direction:column;width:min(100%,260px)}
+.eu{grid-area:2/2;align-self:end;display:block;width:auto;height:clamp(420px,calc(100vh - 250px),640px);max-width:none;margin-top:22px;filter:drop-shadow(-18px 10px 26px rgba(10,12,6,.55))}
 
 .bts{display:flex;flex-wrap:wrap;gap:12px}
 .bt{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;font-weight:600;text-decoration:none;background:var(--mata);color:var(--claro);clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);transition:background .15s}
@@ -67,7 +69,16 @@ nav a:hover{border-color:var(--latao)}
 .lado.a .bt{background:var(--tinta);color:var(--claro)}
 .lado.a .bt:hover{background:var(--oliva)}
 
-.def{background:#22271a url(camo.jpg) center/cover;padding:clamp(48px,7vw,104px) 0}
+.docs{background:var(--mata);padding:clamp(56px,8vw,108px) 0}
+.docs h2{color:var(--areia)}
+.docs .g{font-size:1.24rem;max-width:44ch;margin:20px 0 0}
+.docs .tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,60px);margin:44px 0 38px}
+.docs h3{font:800 2.1rem/1 Estencil,Impact,sans-serif;text-transform:uppercase;color:var(--latao);padding-bottom:16px;border-bottom:4px dashed var(--musgo)}
+.docs ul{list-style:none}
+.docs li{padding:11px 0;font-size:1.12rem;border-bottom:1px solid rgba(217,204,161,.24)}
+.docs .nota{color:var(--apoio);margin-top:22px;max-width:60ch}
+
+.def{background:#22271a url(tecido.jpg) center/cover;padding:clamp(48px,7vw,104px) 0}
 .def .f{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);align-items:stretch}
 .placa{background:var(--noite);padding:clamp(28px,4.4vw,60px)}
 .placa h2{color:var(--latao)}
@@ -91,6 +102,12 @@ nav a:hover{border-color:var(--latao)}
 .passos li::before{content:"";position:absolute;top:-14px;left:0;width:24px;height:24px;background:var(--latao);transform:rotate(45deg) scale(.82)}
 .passos li p{color:var(--apoio);margin-top:6px}
 
+.edu{background:linear-gradient(rgba(14,16,9,.34),rgba(14,16,9,.34)),#3c4527 url(tecido.jpg) center/cover;padding:clamp(56px,8vw,104px) 0}
+.edu .tarjas{display:flex;flex-wrap:wrap;gap:clamp(12px,2vw,26px)}
+.edu .tarja{font:800 clamp(2.5rem,6.4vw,5rem)/1 Estencil,Impact,sans-serif;text-transform:uppercase;color:#17190f;padding:.3em .55em .24em;background:repeating-linear-gradient(90deg,rgba(0,0,0,.05) 0 2px,transparent 2px 4px),repeating-linear-gradient(0deg,#a89a6c 0 2px,#b5a777 2px 4px);outline:2px dashed rgba(38,34,18,.7);outline-offset:-8px;box-shadow:0 5px 12px rgba(8,10,4,.6)}
+.edu .txt{background:var(--noite);padding:clamp(24px,3.4vw,44px);margin-top:clamp(18px,2.4vw,30px);max-width:760px}
+.edu .txt p{font-size:1.24rem}.edu .txt p+p{margin-top:12px;color:var(--areia)}
+
 .sob{padding:clamp(60px,8vw,112px) 0}
 .sob .f{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:clamp(28px,6vw,90px);align-items:center}
 .sob p{margin-top:18px;max-width:56ch;font-size:1.14rem}
@@ -104,13 +121,15 @@ nav a:hover{border-color:var(--latao)}
 footer{padding:26px 0;color:var(--apoio)}
 
 @media (max-width:900px){
- .abre .f{grid-template-columns:1fr;min-height:0;padding-top:30px}
- .fala{display:contents}
- .fala h1{order:1;width:auto;font-size:min(17.6vw,9rem);position:relative}
- .eu{order:2;height:auto;width:min(100%,440px);justify-self:center;margin:4px 0 0;position:relative;z-index:1}
- .fala .sai{order:3;background:var(--noite);margin:0 -20px;padding:26px 20px 34px;position:relative;z-index:2}
- .fala p{margin:0 0 22px;max-width:none}
- .serv,.def .f,.sob .f,.trof .f{grid-template-columns:1fr}
+ .abre .f{grid-template-columns:minmax(0,1fr);padding-top:26px}
+ .topo{gap:8px;margin:0 -10px}
+ .topo img{width:min(100%,170px)}
+ .abre h1{font-size:min(8.9vw,5rem)}.abre h1 span{display:block}
+ .eu{grid-area:auto;height:auto;width:min(100%,440px);justify-self:center;margin:14px 0 0;position:relative;z-index:1}
+ .sai{display:block;order:3;background:var(--noite);margin:0 -20px;padding:26px 20px 34px;position:relative;z-index:2}
+ .sai p{margin:0 0 22px;max-width:none;background:none;padding:0}
+ .sai .bts{flex-direction:row;width:auto}
+ .serv,.def .f,.sob .f,.trof .f,.docs .tres{grid-template-columns:1fr}
  .lado.a,.lado.b{padding-inline:20px}
  .folha{margin:0 10px;top:-14px}
  .passos ol{grid-template-columns:1fr;margin-top:34px}
@@ -118,7 +137,7 @@ footer{padding:26px 0;color:var(--apoio)}
  .passos li::before{top:0;left:-14px}
  .passos li:last-child{padding-bottom:0}
 }
-@media (max-width:560px){nav a.x{display:none}.marca{font-size:1.65rem}.bts .bt,.lado .bt{width:100%}.f{width:calc(100% - 40px)}}
+@media (max-width:560px){nav a.x{display:none}.marca{font-size:1.65rem}.bts .bt,.lado .bt{width:100%}.docs h2{font-size:min(2.9rem,12.4vw)}.f{width:calc(100% - 40px)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bt{transition:none}}
 </style>
 </head>
@@ -127,13 +146,15 @@ footer{padding:26px 0;color:var(--apoio)}
 <nav aria-label="Principal"><a href="#defensio">Defensio</a><a href="#trofeus">Troféus</a><a class="x" href="#servicos">Serviços</a><a class="x" href="#sobre">Sobre</a><a href="#contato">Contato</a></nav></div></header>
 <main>
 <div class="abre" id="inicio"><div class="f">
-  <div class="fala">
-    <h1><span>Giancarlos</span><span>Bandeira</span></h1>
+  <div class="topo">
+    <img src="logo-bandtech.png" width="800" height="380" alt="BandTech Soluções Digitais">
+    <h1><span>Giancarlos</span> <span>Bandeira</span></h1>
+    <img src="logo-defensio.png" width="600" height="400" alt="Defensio Práticas Esportivas">
+  </div>
     <div class="sai">
-      <p>Vendedor credenciado da Defensio, em Lago da Pedra, MA. Na BandTech, sou especialista em troféus personalizados para torneios de aves e faço serviços gráficos e de TI.</p>
+      <p>Vendedor credenciado da Defensio, em Lago da Pedra, MA. Na BandTech, sou especialista em troféus personalizados e faço serviços gráficos, de TI, documentos e serviços digitais. Também trabalho na Educação.</p>
       <div class="bts"><a class="bt p" href="#defensio">Conhecer a Defensio</a><a class="bt" href="https://wa.me/5599991351548?text=Ol%C3%A1%2C%20Giancarlos!%20Vi%20seu%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento</a></div>
     </div>
-  </div>
   <img class="eu" src="giancarlos.webp" width="1624" height="2050" alt="Giancarlos Bandeira, de camisa verde oliva da Defensio e braços cruzados">
 </div></div>
 <div class="fita" aria-hidden="true"></div>
@@ -168,8 +189,8 @@ footer{padding:26px 0;color:var(--apoio)}
 
 <section class="trof" id="trofeus"><div class="f">
   <div>
-    <h2>Troféus <span>para torneios de aves</span></h2>
-    <p>Troféus personalizados são a minha especialidade. Conte como é o seu torneio e peça o orçamento.</p>
+    <h2>Troféus <span>personalizados</span></h2>
+    <p>É a minha especialidade. Conte como é o seu evento e peça o orçamento.</p>
     <div class="bts"><a class="bt p" href="https://wa.me/5599991351548?text=Ol%C3%A1%2C%20Giancarlos!%20Quero%20um%20or%C3%A7amento%20de%20trof%C3%A9us." target="_blank" rel="noopener">Orçar troféus</a></div>
   </div>
   <div><h3>Também faço para</h3><ul><li>Corridas</li></ul><h3>E ainda</h3><ul><li>Placas</li><li>Medalhas</li></ul></div>
@@ -190,11 +211,28 @@ footer{padding:26px 0;color:var(--apoio)}
   </article>
 </section>
 
+<section class="docs" id="documentos"><div class="f">
+  <h2>Documentos e serviços digitais</h2>
+  <p class="g">Precisa resolver um documento ou um serviço pela internet? Chame no WhatsApp e diga qual é.</p>
+  <div class="tres">
+    <div><h3>Governo</h3><ul><li>Agendamento de RG</li><li>CPF</li><li>Passaporte</li><li>Conta e assinatura GOV.BR</li><li>Senha do Meu INSS</li><li>Certidões negativas</li><li>DETRAN</li><li>Carteira Internacional de Vacinação</li></ul></div>
+    <div><h3>Papelaria</h3><ul><li>Impressão e xerox</li><li>Digitação</li><li>Digitalização</li><li>Currículos</li><li>Segunda via de boletos</li><li>Consulta ao Serasa e SPC</li></ul></div>
+    <div><h3>Games</h3><ul><li>Jogos de PS2</li><li>Controles de PS2</li><li>Acessórios de PS2</li></ul></div>
+  </div>
+  <div class="bts"><a class="bt p" href="https://wa.me/5599991351548?text=Ol%C3%A1%2C%20Giancarlos!%20Preciso%20de%20um%20documento%20ou%20servi%C3%A7o%20digital." target="_blank" rel="noopener">Pedir este serviço</a></div>
+  <p class="nota">Atendimento particular de apoio, sem vínculo com os órgãos do governo.</p>
+</div></section>
+
+<section class="edu" id="educacao"><div class="f">
+  <div class="tarjas"><h2 class="tarja">Educação</h2><span class="tarja">Desde 2006</span></div>
+  <div class="txt"><p>Também trabalho na Educação, como servidor público, desde 2006.</p><p>Licenciado em Pedagogia e em Educação Física.</p></div>
+</div></section>
+
 <section class="sob" id="sobre"><div class="f">
   <div>
     <h2>Quem atende você</h2>
     <p>Trabalho com informática desde 2005. Em junho de 2006 criei a BandGames, que deu origem à BandTech. As artes gráficas eu faço em parceria com a Mega Criativa.</p>
-    <p>Sou licenciado em Pedagogia e em Educação Física e servidor público na Educação. Por isso, explico cada solução de um jeito fácil de entender.</p>
+    <p>Meu trabalho na Educação me ajuda a explicar cada solução de um jeito fácil de entender.</p>
     <p>Entrego o que prometo, no prazo combinado, com honestidade sobre o que é possível e o que não é.</p>
   </div>
   <svg viewBox="0 0 480 430" role="img" aria-label="Duas plaquetas de identificação: Bandeira, Giancarlos, TI desde 2005, Lago da Pedra MA; e BandGames, junho de 2006, BandTech">
