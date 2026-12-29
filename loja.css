@@ -195,3 +195,22 @@ html{scroll-padding-top:140px}
 .def1 p{margin-bottom:0}.def1 .faz{margin-top:14px;padding-top:14px;border-top:2px solid var(--latao);font-weight:600;color:#ecd08a;max-width:34ch}
 .def1 h2{font-size:clamp(3.2rem,6.6vw,5.8rem)}
 @media (max-width:640px){.slide .f{height:660px}.def1 .faz{margin-top:12px;padding-top:12px}}
+/* Despachante: selo e pacotes do CR */
+.retrato{position:relative;width:min(100%,420px);margin-inline:auto}.desp .retrato img{width:100%}
+.desp .retrato .logodan{position:absolute;right:-5%;bottom:-6%;width:42%;border:0;box-shadow:0 8px 22px rgba(0,0,0,.6)}
+.planos{grid-column:1/-1;margin-top:clamp(12px,2vw,24px)}
+.planos .grande{font-size:clamp(2.1rem,5vw,3.8rem);line-height:1;color:var(--claro);text-wrap:balance}.planos .grande span{color:var(--latao)}
+.dois{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:28px}
+.plano{display:flex;flex-direction:column;background:var(--claro);color:var(--tinta);border-radius:16px;padding:clamp(22px,3vw,36px)}
+.plano.pre{background:#e0b056}
+.plano h4{font:800 clamp(2rem,3.6vw,2.8rem)/1 Estencil,Impact,sans-serif;text-transform:uppercase}
+.plano ul{list-style:none;margin:16px 0 24px}.plano li{position:relative;padding:11px 0 11px 34px;border-top:1px solid rgba(27,30,19,.22);font-weight:600;font-size:1.12rem;line-height:1.3}
+.plano li::before{content:"";position:absolute;left:5px;top:13px;width:8px;height:15px;border:solid var(--tinta);border-width:0 3.5px 3.5px 0;transform:rotate(42deg)}
+.desp .plano p{text-align:left}.plano.pre ul{margin-bottom:0}
+.desp .plano .tiros{display:flex;align-items:center;gap:14px;font-weight:600;font-size:1.25rem;line-height:1.2;margin-top:8px}.plano .tiros b{font:800 clamp(4.6rem,9vw,6.4rem)/.9 Estencil,Impact,sans-serif}
+.desp .plano .nunca{font-weight:600;margin:14px 0 24px}
+.plano .bt.bt.bt{margin-top:auto;background:var(--tinta);color:var(--claro);border-color:var(--tinta)}.plano .bt.bt.bt:hover,.plano .bt.bt.bt.toque,.plano .bt.bt.bt:active{color:var(--claro)}.plano .bt::before{background:var(--oliva)}
+.desp .planos .nota{color:var(--apoio);font-size:1rem;margin-top:20px}
+@media (max-width:800px){.retrato{width:min(84%,340px)}.planos .grande{text-align:center}.desp .bts{justify-content:center}.dois{grid-template-columns:minmax(0,1fr)}}
+.desp .bt .ic{width:26px;height:26px;flex:none;margin-right:10px}
+.desp .g~.bts{margin-top:24px}
